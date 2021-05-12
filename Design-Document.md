@@ -1,17 +1,18 @@
-# Design Document
-
-
 ## 1. Considerations
 
 
 #### 1.1 Assumptions
-*In this section describe any assumptions, background, or dependencies of the software, its use, the operational environment, or significant project issues.*
+* This utility was designed in view of creating an in-house password manager whose protection is under the full control of an end-user. The toolkit aims to be more flexible and accomodating than the majority of the proprietary/cloud-hosted password management systems.
+* This package comes at a cost of little to no durability, given that there is a large scope of working with questionable cipher implementations and invalid configurations, hence it is recommended for the end-user to have a decent background in **cryptography**, **programming**, and **systems**.
 
-#### 1.2 Constraints
+#### 1.2 System Environment
+*In this section describe the system environment on which the software will be executing. Include any specific reasons why this system was chosen and if there are any plans to include new sections to the list of current ones.*
+
+#### 1.3 Dependencies
+
+#### 1.4 Constraints
 *In this section describe any constraints on the system that have a significant impact on the design of the system.*
 
-#### 1.3 System Environment
-*In this section describe the system environment on which the software will be executing. Include any specific reasons why this system was chosen and if there are any plans to include new sections to the list of current ones.*
 
 ## 2. Architecture
 
