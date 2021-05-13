@@ -6,6 +6,15 @@
 * This package comes at a cost of little to no durability, given that there is a large scope of working with questionable cipher implementations and invalid configurations, hence it is recommended for the end-user to have a decent background in **cryptography**, **programming**, and **systems**.
 
 #### 1.2 System Environment
+* The utility is developed as a Python package, since
+    - Python's default cryptographic package comes shipped with popular cryptosystems such as [AES, RSA, ECDSA etc.](https://cryptography.io/en/2.7/hazmat/primitives/)  
+    - Python integrates well with popular cryptographic suites such as `OpenSSL`, `GPG`, `bcrypt`, `argon`, `scrypt` etc.
+    - The requirement for in-house password management does not demand performant workloads, as opposed to AuthN/AuthZ schemes.
+
+* At the moment, `sec-vault` requires the latest version of Python3.x `(>=Python v3.8 Recommended)`.
+* The toolkit can be built from source, and can be fetched from the PyPI index as well: `pip install sec-vault`
+* The utility is also available via the `snap` store ( `snap install sec-vault` ).
+
 *In this section describe the system environment on which the software will be executing. Include any specific reasons why this system was chosen and if there are any plans to include new sections to the list of current ones.*
 
 #### 1.3 Dependencies
