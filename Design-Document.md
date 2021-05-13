@@ -11,13 +11,16 @@
     - Python integrates well with popular cryptographic suites such as `OpenSSL`, `GPG`, `bcrypt`, `argon`, `scrypt` etc.
     - The requirement for in-house password management does not demand performant workloads, as opposed to AuthN/AuthZ schemes.
 
-* At the moment, `sec-vault` requires the latest version of Python3.x `(>=Python v3.8 Recommended)`.
-* The toolkit can be built from source, and can be fetched from the PyPI index as well: `pip install sec-vault`
-* The utility is also available via the `snap` store ( `snap install sec-vault` ).
-
-*In this section describe the system environment on which the software will be executing. Include any specific reasons why this system was chosen and if there are any plans to include new sections to the list of current ones.*
+* The utility aims to be cross-platform, however it is currently tested only on Linux. Windows users can
+    - build the toolkit from source
+    - fetch the package from PyPI index
+    - perform the above methods even in a `WSL` environment as well.
 
 #### 1.3 Dependencies
+
+* At the moment, `sec-vault` requires the latest version of Python3.x `(>=Python v3.8 Recommended)`.
+* The toolkit can be built from source (see `Makefile`), and can be fetched from the PyPI index as well: `pip install sec-vault`
+* The utility is also available via the `snap` store ( `snap install sec-vault` ).
 
 #### 1.4 Constraints
 *In this section describe any constraints on the system that have a significant impact on the design of the system.*
