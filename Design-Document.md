@@ -22,9 +22,6 @@
 * The toolkit can be built from source (see `Makefile`), and can be fetched from the PyPI index as well: `pip install sec-vault`
 * The utility is also available via the `snap` store ( `snap install sec-vault` ).
 
-#### 1.4 Constraints
-*In this section describe any constraints on the system that have a significant impact on the design of the system.*
-
 
 ## 2. Architecture
 
