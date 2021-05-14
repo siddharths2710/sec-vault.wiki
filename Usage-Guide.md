@@ -41,3 +41,10 @@ optional arguments:
                         Path to YAML-based parameter file
 
 ```
+
+Following sample commands can be invoked to interact with a vault file:
+- For initial vault creation, the command is `sec-vault --create-vault --cipher-suite <CIPHER_SUITE> --vault-file /path/to/secret.vault`
+- To add a password entry in vault file, you can `sec-vault --add-entry --record-type <RECORD_TYPE> --cipher-suite <CIPHER_SUITE> --vault-file /path/to/secret.vault`
+- To remove a password entry in vault file, you can `sec-vault --del-entry --record-type <RECORD_TYPE> --cipher-suite <CIPHER_SUITE> --vault-file /path/to/secret.vault`
+- To find a search term against stored records, the command is `sec-vault --search-vault <SEARCH_TERM> --record-type <RECORD_TYPE> --cipher-suite <CIPHER_SUITE> --vault-file /path/to/secret.vault`
+- To view the entire vault contents in json format, the command is `sec-vault --display-vault --display-format json --record-type <RECORD_TYPE> --cipher-suite <CIPHER_SUITE> --vault-file /path/to/secret.vault`
