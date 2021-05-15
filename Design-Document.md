@@ -18,9 +18,12 @@
 
 #### 1.3 Dependencies
 
-* At the moment, `sec-vault` requires the latest version of Python3.x `(>=Python v3.8 Recommended)`.
-* The toolkit can be built from source (see `Makefile`), and can be fetched from the PyPI index as well: `pip install sec-vault`
-* The utility is also available via the `snap` store ( `snap install sec-vault` ).
+* At the moment, `sec-vault` requires the latest version of Python3.x 
+    - `(>=Python v3.8 Recommended)`.
+* The toolkit can be built from source (see `Makefile`), and can be fetched from the PyPI index as well: 
+    - `pip install sec-vault`
+* The utility is also available via the `snap` store. 
+    - `snap install sec-vault`
 
 
 ## 2. Architecture
