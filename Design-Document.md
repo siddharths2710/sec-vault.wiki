@@ -32,20 +32,13 @@
 #### 2.1 Overview
 *Provide here a descriptive overview of the software/system/application architecture.*
 
-#### 2.2 Component Diagrams
-*Provide here the diagram and a detailed description of its most valuable parts. There may be multiple diagrams. Include a description for each diagram. Subsections can be used to list components and their descriptions.*
-
-#### 2.3 Class Diagrams
+#### 2.2 Class Diagram
 *Provide here any class diagrams needed to illustrate the application. These can be ordered by which component they construct or contribute to. If there is any ambiguity in the diagram or if any piece needs more description provide it here as well in a subsection.*
 
-#### 2.4 Sequence Diagrams
-*Provide here any sequence diagrams. If possible list the use case they contribute to or solve. Provide descriptions if possible.*
-
+#### 2.3 Sequence Diagram
+    ![Sec-vault Sequence Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/sequence.uml)
 #### 2.5 Deployment Diagrams
 *Provide here the deployment diagram for the system including any information needed to describe it. Also, include any information needed to describe future scaling of the system.*
-
-#### 2.6 Other Diagrams
-*Provide here any additional diagrams and their descriptions in subsections.*
 
 ## 3 User Interface Design
 * The command-line arguments and sample invocation of the `sec-vault` toolkit is given in the [https://github.com/siddharths2710/sec-vault/wiki/Usage-Guide](Usage Guide)
