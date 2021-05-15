@@ -45,7 +45,7 @@
 *Provide here any additional diagrams and their descriptions in subsections.*
 
 ## 3 User Interface Design
-*Provide here any user interface mock-ups or templates. Include explanations to describe the screen flow or progression.*
+* The command-line arguments and sample invocation of the `sec-vault` toolkit is given in the [https://github.com/siddharths2710/sec-vault/wiki/Usage-Guide](Usage Guide)
 
 ## 4 Appendices and References
 
