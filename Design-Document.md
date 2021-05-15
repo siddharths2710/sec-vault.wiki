@@ -36,7 +36,7 @@
 *Provide here any class diagrams needed to illustrate the application. These can be ordered by which component they construct or contribute to. If there is any ambiguity in the diagram or if any piece needs more description provide it here as well in a subsection.*
 
 #### 2.3 Sequence Diagram
-    ![Sec-vault Sequence Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/sequence.uml)
+![Sec-vault Sequence Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/sequence.uml)
 #### 2.5 Deployment Diagrams
 *Provide here the deployment diagram for the system including any information needed to describe it. Also, include any information needed to describe future scaling of the system.*
 
