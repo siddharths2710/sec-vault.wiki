@@ -49,4 +49,4 @@ The `sec-vault` system is kept as modular as possible in view of separating belo
 ![Sec-vault Sequence Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/sequence.uml)
 
 ## 3 User Interface Design
-* The command-line arguments and sample invocation of the `sec-vault` toolkit is given in the [https://github.com/siddharths2710/sec-vault/wiki/Usage-Guide](Usage Guide)
+* The command-line arguments and sample invocation of the `sec-vault` toolkit is given in the [Usage Guide](https://github.com/siddharths2710/sec-vault/wiki/Usage-Guide)
