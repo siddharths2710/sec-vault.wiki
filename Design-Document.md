@@ -28,26 +28,25 @@
 
 ## 2. Architecture
 
+This section outlines possible workflows in the usage of `sec-vault`, and the entities responsible for such workflows as well.
 
 #### 2.1 Overview
-*Provide here a descriptive overview of the software/system/application architecture.*
+The `sec-vault` system is kept as modular as possible in view of separating below functionality:
+* Usage of third-party cryptographic libraries/binaries
+* Specification of essential cryptographic primitives:
+    - cipher backend
+    - configurations for the dependent cryptosystem
+    - cryptographic keys and parameters
+* Operations permissible on the vault file
+* Representation of a credential record as a Data Model
+
+#### 2.1 Component Diagram
 
 #### 2.2 Class Diagram
 *Provide here any class diagrams needed to illustrate the application. These can be ordered by which component they construct or contribute to. If there is any ambiguity in the diagram or if any piece needs more description provide it here as well in a subsection.*
 
 #### 2.3 Sequence Diagram
 ![Sec-vault Sequence Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/sequence.uml)
-#### 2.5 Deployment Diagrams
-*Provide here the deployment diagram for the system including any information needed to describe it. Also, include any information needed to describe future scaling of the system.*
 
 ## 3 User Interface Design
 * The command-line arguments and sample invocation of the `sec-vault` toolkit is given in the [https://github.com/siddharths2710/sec-vault/wiki/Usage-Guide](Usage Guide)
-
-## 4 Appendices and References
-
-
-#### 4.1 Definitions and Abbreviations
-*List here any definitions or abbreviations that could be used to help a new team member understand any jargon that is frequently referenced in the design document.*
-
-#### 4.2 References
-*List here any references that can be used to give extra information on a topic found in the design document. These references can be referred to using superscript in the rest of the document.*
