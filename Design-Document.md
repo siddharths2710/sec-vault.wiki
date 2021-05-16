@@ -41,7 +41,7 @@ The `sec-vault` system is kept as modular as possible in view of separating belo
 * Representation of a credential record as a Data Model
 
 #### 2.1 Component Diagram
-![Sec-vault Component Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/component.uml)
+![Sec-vault Component Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=png&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/component.uml)
 
 
 #### 2.2 Class Diagram
