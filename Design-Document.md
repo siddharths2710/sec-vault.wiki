@@ -7,7 +7,7 @@
 
 #### 1.2 System Environment
 * The utility is developed as a Python package, since
-    - Python's default cryptographic package comes shipped with popular cryptosystems such as [AES, RSA, ECDSA etc.](https://cryptography.io/en/2.7/hazmat/primitives/)  
+    - Python's default cryptographic package comes shipped with popular ciphers such as [AES, RSA, ECDSA etc.](https://cryptography.io/en/2.7/hazmat/primitives/)  
     - Python integrates well with popular cryptographic suites such as `OpenSSL`, `GPG`, `bcrypt`, `argon`, `scrypt` etc.
     - The requirement for in-house password management does not demand performant workloads, as opposed to AuthN/AuthZ schemes.
 
@@ -45,10 +45,11 @@ The `sec-vault` system is kept as modular as possible in view of separating belo
 
 
 #### 2.2 Class Diagram
-*Provide here any class diagrams needed to illustrate the application. These can be ordered by which component they construct or contribute to. If there is any ambiguity in the diagram or if any piece needs more description provide it here as well in a subsection.*
+![Sec-vault Class Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=png&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/class.uml)
 
 #### 2.3 Sequence Diagram
 ![Sec-vault Sequence Diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/siddharths2710/sec-vault/master/docs/plantuml/sequence.uml)
 
 ## 3 User Interface Design
-* The command-line arguments and sample invocation of the `sec-vault` toolkit is given in the [Usage Guide](https://github.com/siddharths2710/sec-vault/wiki/Usage-Guide)
+* The `sec-vault` utility is currently developed as a command-line interface that exposes required options and switches so that the end-user can interact with the toolkit and perform operations such as vault creation, addition, deletion and modification of records, cryptographic backend, cipher parameter and argument specification, etc.
+* The command-line arguments and sample invocation of the `sec-vault` toolkit is documented in the [Usage Guide](https://github.com/siddharths2710/sec-vault/wiki/Usage-Guide)
