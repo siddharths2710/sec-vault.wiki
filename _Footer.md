@@ -1,1 +1,1 @@
-> Copyright Sid Srinivas &copy; 2021
+> Copyright Sid Srinivas&copy; 2021
